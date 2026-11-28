@@ -1,0 +1,35 @@
+.root {
+    -fx-background-color: #F0F0F0;
+}
+
+.circle {
+    -fx-fill: coral;
+    -fx-effect: dropshadow(gaussian, #000000, 10, 0.5, 0, 0);
+}
+
+.button {
+    -fx-font-size: 14px;
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #45a049;
+}
+
+.button:pressed {
+    -fx-background-color: #3e8e41;
+}
+
+.button:disabled {
+    -fx-opacity: 0.6;
+}
+
+.status {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+}
